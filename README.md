@@ -3,6 +3,8 @@
 ## User Documentation 📰
 This is a ten question maths quiz with user selected difficulty levels ranging from easy to hard.
 
+![Image showing the introduction screen of the quiz game. Simple text saying Maths Quiz](images/splash_screenshot.png)
+
 ### How to use the app ⌨️
 1. Run the app (see [Technical Documentation](https://github.com/jasonnul/M4_Formative/edit/main/README.md#technical-documentation-%EF%B8%8F) for more info).
 2. Wait for the title screen to disappear.
