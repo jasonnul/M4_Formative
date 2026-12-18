@@ -8,8 +8,6 @@ Contains three functions for easy, medium or hard questions.
 
 import random as rd
 
-correct_count = 0
-
 def easy_questions():
     """Ask one addition question and generate a response based on the users input.
     

@@ -5,18 +5,14 @@ The user needs to read what is on the screen and answer the ten maths questions.
 Following this the quiz will return a score and feedback.
 """
 
-# Created with Python version 3.14.7
-
-from datetime import datetime as dt
 import user_greeting
 import questions
 import welcome_screen
 
-current_hour = dt.now().hour
 question_count = 0
 correct_count = 0
 
-# print(welcome_screen)
+print(welcome_screen)
 
 print("📝 Welcome to the maths quiz! 🧠")
 
@@ -27,7 +23,7 @@ while True:
     difficulty_level = input(f"\n{user_name}, what level of difficulty would you like? \nFor easy enter 1 \nFor medium enter 2 \nFor hard enter 3 \n")
     if difficulty_level in ("1", "2", "3"):
         break
-    print("❗Unexpected answer, please try again.")
+    print("⛔ Unexpected answer, please try again.")
 
 try:
     if difficulty_level == "1":
@@ -37,7 +33,7 @@ try:
                     correct_count += 1
                 question_count += 1
             except ValueError:
-                print("❗Unexpected answer, try again\n")
+                print("⛔ Unexpected answer, try again\n")
         
     elif difficulty_level == "2":
         while question_count <10:
@@ -46,7 +42,7 @@ try:
                     correct_count += 1
                 question_count += 1
             except ValueError:
-                print("❗Unexpected answer, try again\n")
+                print("⛔ Unexpected answer, try again\n")
 
     elif difficulty_level == "3":
         while question_count <10:
@@ -55,11 +51,11 @@ try:
                     correct_count += 1
                 question_count += 1
             except ValueError:
-                print("❗Unexpected answer, try again\n")
+                print("⛔ Unexpected answer, try again\n")
 except ValueError:
-    print("❗Incorrect value entered\n")
+    print("⛔ Incorrect value entered\n")
 except NameError:
-    print("❗Incorrect value entered\n")
+    print("⛔ Incorrect value entered\n")
 
 percentage_score = correct_count * 10
 
