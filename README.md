@@ -1,6 +1,7 @@
 # IFSCP M4_Formative - Maths Quiz 🧠
 Built using Python 3.14.7 and Visual Studio Code v1.151.0.
 
+
 ## User Documentation 📰
 This is a ten question maths quiz with user selected difficulty levels ranging from easy to hard.
 
@@ -17,6 +18,8 @@ This is a ten question maths quiz with user selected difficulty levels ranging f
 >Division questions **DO NOT** use any decimal places. All answers should be rounded **down** to the nearest whole number.
 5. Once you have selected your difficulty you will be asked ten (10) questions. Answer each question as they come up using **numbers only (0-9)**. Answering with text will throw up an error and you will be set a new question.
 6. Once you have completed your ten questions you will receive your score and a message based on how well you did.
+
+
 
 ## Technical Documentation 🖥️
 
