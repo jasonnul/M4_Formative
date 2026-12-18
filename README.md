@@ -23,6 +23,7 @@ This is a ten question maths quiz with user selected difficulty levels ranging f
 
 ## Technical Documentation 🖥️
 Built and tested using Python 3.14.7 and Visual Studio Code v1.151.0.
+All efforts have been taken to align with PEP 257 for DocString conventions, and the prescriptive Pythonic naming conventions.
 
 ### Minimum recommended requirements ⌨️
 - Python 3.9 or newer (tested on Python 3.14.7).
