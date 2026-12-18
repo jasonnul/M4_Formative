@@ -5,7 +5,7 @@ This is a ten question maths quiz with user selected difficulty levels ranging f
 
 ### How to use the app ⌨️
 1. Run the app (see [Technical Documentation](https://github.com/jasonnul/M4_Formative/edit/main/README.md#technical-documentation-%EF%B8%8F) for more info).
-2. Wait for the introduction screen to disappear.
+2. Wait for the title screen to disappear.
 3. In the terminal follow the on-screen prompts.
 4. First you can select your user name, which will be used to refer to you throughout the program.
 5. Next you will be asked to select a difficulty level. 1 = Easy; 2 = Medium; 3 = Hard.
@@ -38,7 +38,7 @@ Built and tested using Python 3.14.7 and Visual Studio Code v1.151.0.
 
 ### Code Structure 🌳
 This is a procedural, imperative Python program.
-This program contains the script **_main.py_** and two modules; **_questions.py_** and **_user_greeting.py_**.
+This program contains the script **_main.py_** and three modules; **_questions.py_**, **_user_greeting.py_** and **_welcome_screen.py_**.
 
 #### main.py
 This is the actionable program that calls on imported functions and modules, and defines variables .
@@ -48,6 +48,7 @@ The functions, modules and variables are as referenced in the below table:
 | --- | --- | --- |
 | Module | user_greeting.py | Module used to return a greeting based on the hour of the day |
 | Module | questions.py | Module used to print questions based on the difficulty level selected |
+| Module | welcome_screen.py | Module used to build a welcome screen to be displayed before the game starts |
 | Variable | question_count | Keeps count of the number of questions asked |
 | Variable | correct_count | Keeps count of the number of correct responses (BOOL = True) |
 | Variable | user_name | Stores the user name - the .title function capitalises the initial character |
@@ -86,9 +87,20 @@ Modules, functions and variables contained in the questions module are shown bel
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Module | datetime.datetime | imported as dt. This is used to return the local hour integer |
+| Module | datetime.datetime | imported as dt This is used to return the local hour integer |
 | Variable | user_hour | Variable used to store the current hour in local time as an integer |
 | Function | greeting_message() | Compares user_hour against integers to assign a message based on whether the local time is morning (<12), afternoon (<17) or night (else) |
+
+#### welcome_screen.py
+A module built with turtle to create a game introduction screen.
+Modules, functions and variables contained in the questions module are shown below:
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Module | turtle | imported as tn this module is a graphics module used for drawing |
+
+>[!NOTE]
+>All other functions in welcome.screen.py are normal Python turtle functions available in the [Python Library](https://docs.python.org/3/library/turtle.html)
 
 >[!WARNING]
 >This app has not undergone UAT.
