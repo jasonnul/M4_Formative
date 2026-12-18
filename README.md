@@ -1,6 +1,4 @@
 # IFSCP M4_Formative - Maths Quiz 🧠
-Built using Python 3.14.7 and Visual Studio Code v1.151.0.
-
 
 ## User Documentation 📰
 This is a ten question maths quiz with user selected difficulty levels ranging from easy to hard.
@@ -19,9 +17,10 @@ This is a ten question maths quiz with user selected difficulty levels ranging f
 5. Once you have selected your difficulty you will be asked ten (10) questions. Answer each question as they come up using **numbers only (0-9)**. Answering with text will throw up an error and you will be set a new question.
 6. Once you have completed your ten questions you will receive your score and a message based on how well you did.
 
-
+#
 
 ## Technical Documentation 🖥️
+Built and tested using Python 3.14.7 and Visual Studio Code v1.151.0.
 
 ### Minimum recommended requirements ⌨️
 - Python 3.9 or newer (tested on Python 3.14.7).
@@ -33,7 +32,9 @@ This is a ten question maths quiz with user selected difficulty levels ranging f
 ### How to run the app 🏃
 1. Install Python version 3.9 or newer from [python.org](https://www.python.org/downloads/) based on your OS.
 2. Download the repository from GitHub.
-3. Open and run main.py in your chosen terminal (This was built and tested in Visual Studio Code v1.151.0)
+    - To download the zip [CLICK HERE](https://github.com/jasonnul/M4_Formative/archive/refs/heads/main.zip)
+    - To clone using the web URL [CLICK HERE](https://github.com/jasonnul/M4_Formative.git)
+3. Open and run main.py in your chosen terminal.
 
 ### Code Structure 🌳
 This is a procedural, imperative Python program.
